@@ -1,121 +1,76 @@
 <!doctype html>
-<html lang="da" class="scroll-smooth">
+<html lang="da">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Isbadekar til haven, fra 599 kr. | NordKuld</title>
-<meta name="description" content="NordKuld isbadekar på 350 liter med 5-lags isolering. Fri fragt fra 699 kr. Betal med kort eller MobilePay.">
 <meta name="robots" content="noindex">
-<script src="https://tailwindcss.com"></script>
+<script src="https://cdn.tailwindcss.com"></script>
 </head>
-<body class="bg-stone-50 text-slate-900 font-sans leading-relaxed">
-<p class="bg-slate-900 px-3 py-2 text-center text-xs text-white">Fri fragt fra 699 kr. · 30 dages tilfredshedsgaranti · Dansk kundeservice</p>
-<header class="sticky top-0 z-20 border-b bg-white/95 backdrop-blur">
-  <div class="mx-auto flex max-w-6xl items-center justify-between px-4 py-3">
-    <button id="burger" class="text-2xl lg:hidden" aria-label="Menu">☰</button>
-    <a href="#" class="text-2xl font-black tracking-tight">NordKuld</a>
-    <nav id="desk" class="hidden gap-6 text-sm lg:flex"></nav>
-    <button id="open" aria-label="Kurv" class="flex items-center gap-1 font-bold">Kurv (<span id="count">0</span>)</button>
-  </div>
-  <nav id="menu" class="hidden flex-col border-t px-5 py-3 lg:hidden"></nav>
+<body class="bg-stone-50 text-slate-900 font-sans">
+<div class="bg-slate-900 p-2 text-center text-xs text-white">Fri fragt fra 699 kr. · 30 dages tilfredshedsgaranti · Dansk kundeservice</div>
+<header class="sticky top-0 bg-white border-b p-4 flex justify-between items-center max-w-6xl mx-auto">
+  <a href="#" class="text-2xl font-black">NordKuld</a>
+  <nav class="flex gap-4 text-sm font-medium">
+    <a href="#isbadekar">Isbadekar</a>
+    <a href="#tilbehor">Tilbehør</a>
+    <a href="#faq">FAQ</a>
+  </nav>
 </header>
 
-<main class="mx-auto max-w-6xl space-y-20 px-4 py-8">
-  <section id="isbadekar" class="grid gap-8 lg:grid-cols-2">
-    <div>
-      <img id="big" class="aspect-square w-full rounded-3xl object-cover bg-slate-200" alt="Isbadekar">
-      <div id="thumbs" class="mt-2 grid grid-cols-4 gap-2"></div>
-    </div>
-    <div>
-      <h1 class="text-4xl font-black leading-tight sm:text-5xl">NordKuld isbadekar til haven</h1>
-      <p class="mt-2 text-slate-600">350 liter, 80 x 75 cm og 5-lags isolering.</p>
-      <div id="options" class="mt-5 space-y-3"></div>
-      <p class="mt-5 font-bold">I kassen:</p><ul id="box" class="list-inside list-disc text-sm"></ul>
-      <p id="shipText" class="mt-5 text-sm font-medium text-cyan-800"></p>
-      <progress id="bar" max="699" class="w-full accent-cyan-700"></progress>
-      <button id="buy" class="mt-3 w-full rounded-full bg-slate-900 py-4 text-lg font-bold text-white">Læg i kurven</button>
-    </div>
-  </section>
+<main class="max-w-6xl mx-auto px-4 py-8 space-y-16">
+  <section id="isbadekar" class="grid gap-8 lg:grid-cols-2 items-center">
+    <img src="https://unsplash.com" class="w-full aspect-square object-cover rounded-3xl shadow" alt="NordKuld Isbadekar">
+    <div class="space-y-4">
+      <h1 class="text-4xl font-black">NordKuld isbadekar til haven</h1>
+      <p class="text-slate-600">350 liter · 80 x 75 cm · 5-lags isolering · Klar på 5 min.</p>
+      
+      <div class="space-y-3">
+        <div class="p-4 rounded-2xl border bg-white flex justify-between items-center">
+          <div><p class="font-bold">Isbadekar Basis</p><p class="text-xs text-slate-500">Karret (350 L) + pumpe</p></div>
+          <p class="text-xl font-black">599 kr.</p>
+        </div>
+        <div class="p-4 rounded-2xl border-2 border-cyan-700 bg-cyan-50 flex justify-between items-center">
+          <div><span class="bg-cyan-700 text-white text-xs px-2 py-0.5 rounded-full">Anbefalet · Fri fragt</span><p class="font-bold mt-1">Isbadekar + Termolåg</p><p class="text-xs text-slate-600">Karret + isolerende termolåg</p></div>
+          <p class="text-xl font-black">749 kr.</p>
+        </div>
+        <div class="p-4 rounded-2xl border bg-white flex justify-between items-center">
+          <div><span class="bg-slate-800 text-white text-xs px-2 py-0.5 rounded-full">Spar 250 kr. · Fri fragt</span><p class="font-bold mt-1">Komplet Vinterbader-pakke</p><p class="text-xs text-slate-500">Kar + låg + hue + sokker + termometer</p></div>
+          <p class="text-xl font-black">999 kr.</p>
+        </div>
+      </div>
 
-  <section id="fordele" class="rounded-3xl bg-cyan-900 p-6 text-white">
-    <h2 class="text-3xl font-black">Din isbad-rutine</h2>
-    <div id="levels" class="my-4 flex flex-wrap gap-2"></div>
-    <p id="routine" class="text-xl"></p>
+      <a href="#tilbehor" class="block text-center w-full rounded-full bg-slate-900 py-4 text-white font-bold text-lg">Vælg pakke (Betaling åbner snart)</a>
+    </div>
   </section>
 
   <section id="tilbehor">
-    <h2 class="mb-4 text-3xl font-black">Tilbehør</h2>
-    <div id="acc" class="grid gap-4 sm:grid-cols-3"></div>
+    <h2 class="text-3xl font-black mb-6">Tilbehør til vinterbadning</h2>
+    <div class="grid gap-6 sm:grid-cols-3">
+      <div class="bg-white p-4 rounded-2xl border">
+        <img src="https://unsplash.com" class="w-full h-44 object-cover rounded-xl mb-3" alt="Neoprenhue">
+        <h3 class="font-bold">Neoprenhue (3 mm)</h3>
+        <p class="text-lg font-black my-1">179 kr.</p>
+      </div>
+      <div class="bg-white p-4 rounded-2xl border">
+        <img src="https://unsplash.com" class="w-full h-44 object-cover rounded-xl mb-3" alt="Neoprensokker">
+        <h3 class="font-bold">Neoprensokker (3 mm)</h3>
+        <p class="text-lg font-black my-1">249 kr.</p>
+      </div>
+      <div class="bg-white p-4 rounded-2xl border">
+        <img src="https://unsplash.com" class="w-full h-44 object-cover rounded-xl mb-3" alt="Termometer">
+        <h3 class="font-bold">Flydende Termometer</h3>
+        <p class="text-lg font-black my-1">129 kr.</p>
+      </div>
+    </div>
   </section>
 
-  <section id="faq">
-    <h2 class="mb-4 text-3xl font-black">Ofte stillede spørgsmål</h2>
-    <details class="border-b py-3"><summary class="font-bold cursor-pointer">Hvor koldt skal vandet være?</summary><p class="mt-2">Start ved 10–15 °C i 30–60 sekunder.</p></details>
-    <details class="border-b py-3"><summary class="font-bold cursor-pointer">Kan jeg betale med MobilePay?</summary><p class="mt-2">Ja, med MobilePay eller kort.</p></details>
+  <section id="faq" class="space-y-3">
+    <h2 class="text-3xl font-black">Ofte stillede spørgsmål</h2>
+    <details class="bg-white p-4 rounded-xl border"><summary class="font-bold">Hvor koldt skal vandet være?</summary><p class="mt-2 text-sm">Begyndere starter ved 10–15 °C i 30–60 sekunder.</p></details>
+    <details class="bg-white p-4 rounded-xl border"><summary class="font-bold">Kan jeg betale med MobilePay?</summary><p class="mt-2 text-sm">Ja, vi tager imod MobilePay og kort.</p></details>
   </section>
 </main>
 
-<footer id="fragt" class="border-t p-6 text-center text-sm">NordKuld · CVR: <span data-k="cvr"></span> · <span data-k="mail"></span></footer>
-
-<dialog id="cart" class="m-0 ml-auto h-full max-h-full w-full max-w-sm bg-white p-5 backdrop:bg-black/60">
-  <button id="close" class="underline">Luk</button>
-  <h2 class="my-3 text-2xl font-black">Din kurv</h2>
-  <div id="lines" class="space-y-4"></div>
-</dialog>
-
-<script>
-const CFG = { cvr: "[PENDIENTE-CVR]", mail: "[PENDIENTE-EMAIL]", stripe: { basis: "", laag: "", komplet: "", hue: "", sokker: "", termometer: "" } };
-const P = {
-  basis: { n: "Isbadekar Basis", p: 599, img: "1712161321522-c24f686e4ace", b: ["Isbadekar 350 L"] },
-  laag: { n: "Isbadekar + Termolåg", p: 749, tag: "Anbefalet", img: "1613414871537-d596ddd25f6d", b: ["Isbadekar 350 L", "Termolåg"] },
-  komplet: { n: "Komplet Pakke", p: 999, img: "1681980016814-0bac16721969", b: ["Isbadekar", "Termolåg", "Hue", "Sokker", "Termometer"] },
-  hue: { n: "Neoprenhue", p: 179, img: "1548236339-55676e0726e0" },
-  sokker: { n: "Neoprensokker", p: 249, img: "1613414871537-d596ddd25f6d" },
-  termometer: { n: "Termometer", p: 129, img: "1654146218080-40d0ec9cce46" }
-};
-const $ = id => document.getElementById(id), kr = n => n + " kr.", url = (i, w) => `https://unsplash.com{i}?auto=format&fit=crop&w=${w}&q=75`;
-let sel = "laag", cart = [];
-
-function pick(id) {
-  sel = id; const p = P[id];
-  $("big").src = url(p.img, 900);
-  $("options").innerHTML = ["basis", "laag", "komplet"].map(k => `<button data-pick="${k}" class="flex w-full justify-between rounded-2xl border-2 p-4 text-left ${k===id?"border-cyan-700 bg-cyan-50":"bg-white"}"><span class="font-bold">${P[k].n}</span><span class="font-black">${kr(P[k].p)}</span></button>`).join("");
-  $("box").innerHTML = p.b.map(x => `<li>${x}</li>`).join("");
-  $("bar").value = Math.min(p.p, 699);
-  $("shipText").textContent = p.p >= 699 ? "Fri fragt inkluderet!" : `Mangler ${699 - p.p} kr. for fri fragt`;
-  $("buy").textContent = "Læg i kurven · " + kr(p.p);
-}
-
-function draw() {
-  $("count").textContent = cart.length;
-  $("lines").innerHTML = !cart.length ? "<p>Kurven er tom.</p>" : cart.map(id => `<div class="border-b pb-2 flex justify-between"><span>${P[id].n} (${kr(P[id].p)})</span><button data-del="${id}" class="text-red-600">Fjern</button></div>`).join("");
-}
-
-$("thumbs").innerHTML = ["1681980016814-0bac16721969", "1712161321522-c24f686e4ace", "1613414871537-d596ddd25f6d", "1548236339-55676e0726e0"].map(i => `<button data-img="${i}"><img class="aspect-square rounded-xl object-cover" src="${url(i, 200)}"></button>`).join("");
-$("acc").innerHTML = ["hue", "sokker", "termometer"].map(id => `<div class="rounded-2xl bg-white p-4"><img src="${url(P[id].img, 400)}" class="mb-2 aspect-video w-full rounded-xl object-cover"><h3 class="font-bold">${P[id].n}</h3><p class="mb-2 font-black">${kr(P[id].p)}</p><button data-add="${id}" class="rounded-full bg-slate-900 px-4 py-2 text-sm text-white">Læg i kurven</button></div>`).join("");
-
-const R = [["Begynder", "10–15 °C i 30–60 sek."], ["Øvet", "7–10 °C i 1–2 min."], ["Erfaren", "4–7 °C i 1–3 min."]];
-function lvl(n) {
-  $("levels").innerHTML = R.map((r, i) => `<button data-lvl="${i}" class="rounded-full border px-4 py-1 ${i===n?"bg-white text-cyan-900":""}">${r[0]}</button>`).join("");
-  $("routine").textContent = R[n][1];
-}
-
-const nav = [["isbadekar","Isbadekar"],["tilbehor","Tilbehør"],["fordele","Rutine"],["faq","FAQ"]].map(([a,t])=>`<a class="py-2" href="#${a}">${t}</a>`).join("");
-$("menu").innerHTML = $("desk").innerHTML = nav;
-$("burger").onclick = () => $("menu").classList.toggle("hidden");
-$("buy").onclick = () => { cart.push(sel); draw(); $("cart").showModal(); };
-$("open").onclick = () => { draw(); $("cart").showModal(); };
-$("close").onclick = () => $("cart").close();
-
-document.addEventListener("click", e => {
-  const d = e.target.closest("button")?.dataset; if (!d) return;
-  if (d.pick) pick(d.pick);
-  if (d.img) $("big").src = url(d.img, 900);
-  if (d.lvl) lvl(+d.lvl);
-  if (d.add) { cart.push(d.add); draw(); $("cart").showModal(); }
-  if (d.del) { cart = cart.filter(x => x !== d.del); draw(); }
-});
-document.querySelectorAll("[data-k]").forEach(el => el.textContent = CFG[el.dataset.k]);
-pick("laag"); lvl(0); draw();
-</script>
+<footer class="border-t p-6 text-center text-sm text-slate-500">NordKuld · CVR-nr.: [PENDIENTE] · 14 dages fortrydelsesret</footer>
 </body>
 </html>
