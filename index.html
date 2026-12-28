@@ -103,19 +103,36 @@
 </dialog>
 
 <script>
-// ============ CONFIGURACIÓN RÁPIDA: rellena solo lo que va entre comillas ============
-const CVR_NUMMER = "[PENDIENTE-CVR]";
-const BUTIK_EMAIL = "[PENDIENTE-EMAIL]";
-const BUTIK_ADRESSE = "[PENDIENTE-ADRESSE]";
-const DOMAIN_URL = "[PENDIENTE-DOMINIO]";   // ejemplo: https://tudominio.dk
-const STRIPE_BASIS = "";                     // ejemplo: https://buy.stripe.com/...
-const STRIPE_LAAG = "";
-const STRIPE_KOMPLET = "";
-const STRIPE_HUE = "";
-const STRIPE_SOKKER = "";
-const STRIPE_TERMOMETER = "";
-const FORM_URL = "";                         // opcional: servicio de formularios
-// =====================================================================================
+// CONFIGURACIÓN: cambia solo el texto entre comillas rectas " "
+window.CFG = {
+  CVR_NUMMER: "[PENDIENTE-CVR]",
+  BUTIK_EMAIL: "[PENDIENTE-EMAIL]",
+  BUTIK_ADRESSE: "[PENDIENTE-ADRESSE]",
+  DOMAIN_URL: "[PENDIENTE-DOMINIO]",
+  STRIPE_BASIS: "",
+  STRIPE_LAAG: "",
+  STRIPE_KOMPLET: "",
+  STRIPE_HUE: "",
+  STRIPE_SOKKER: "",
+  STRIPE_TERMOMETER: "",
+  FORM_URL: "",
+};
+</script>
+<script>
+// No editar a partir de aquí
+const {
+  CVR_NUMMER = "[PENDIENTE-CVR]",
+  BUTIK_EMAIL = "[PENDIENTE-EMAIL]",
+  BUTIK_ADRESSE = "[PENDIENTE-ADRESSE]",
+  DOMAIN_URL = "[PENDIENTE-DOMINIO]",
+  STRIPE_BASIS = "",
+  STRIPE_LAAG = "",
+  STRIPE_KOMPLET = "",
+  STRIPE_HUE = "",
+  STRIPE_SOKKER = "",
+  STRIPE_TERMOMETER = "",
+  FORM_URL = "",
+} = window.CFG || {};
 // Productos. "before": precio anterior REAL (el más bajo de los últimos 30 días)
 const P = {
   basis:      { name: "Isbadekar Basis", price: 599, link: STRIPE_BASIS, img: "1712161321522-c24f686e4ace", box: ["Isbadekar 350 L"] },
