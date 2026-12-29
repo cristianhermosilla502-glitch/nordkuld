@@ -37,23 +37,49 @@ h1,h2,h3,.price{font-family:Outfit,system-ui,sans-serif}
 .btn{border-radius:40px}
 .card{background:#fff;border:0;box-shadow:0 8px 24px #10242b14}.card h3{font-size:22px;margin:6px 0}.top{border:3px solid var(--wood)}
 table{background:#fff}ol li{margin-bottom:8px}
+.top-row{display:flex;justify-content:space-between;align-items:center}
+#open{background:var(--wood);border:0;border-radius:30px;padding:8px 14px;font:600 15px system-ui;color:var(--ink)}
+dialog{width:min(92vw,400px);border:0;border-radius:16px;padding:22px;color:var(--ink)}dialog::backdrop{background:#10242bb3}
+#items{list-style:none;padding:0}#items li{display:flex;justify-content:space-between;gap:10px;padding:8px 0}
+#pay{width:100%;border:0;font-size:16px}.x{width:100%;margin-top:10px;background:none;border:0;padding:8px;font-size:16px}
 </style></head><body>
-<header><div class="bar"><div class="logo">NordKuld</div><nav aria-label="Menu"><a href="#pakker">Pakker</a><a href="#tilbehor">Tilbehør</a><a href="#levering">Levering</a><a href="#faq">FAQ</a></nav></div></header>
+<header><div class="bar"><div class="top-row"><div class="logo">NordKuld</div><button id="open">🛒 Kurv (<span id="count">0</span>)</button></div><nav aria-label="Menu"><a href="#pakker">Pakker</a><a href="#tilbehor">Tilbehør</a><a href="#levering">Levering</a><a href="#faq">FAQ</a></nav></div></header>
 <div class="ship">Fri fragt fra 699 kr. og 14 dages fortrydelsesret</div>
 <main>
 <div class="hero"><section><div><h1>Isbadekar til haven – vinterbad derhjemme</h1><p>350 liter til haven eller terrassen. Fra 599 kr.</p><a class="btn" href="#pakker">Se pakkerne</a></div><svg class="scene" viewBox="0 0 400 320" role="img" aria-label="Illustration af et isbadekar i en vinterhave"><circle cx="315" cy="70" r="34" fill="#f2c27a"/><path d="M0 250L70 120l45 80 50-105 75 155z" fill="#2f5d6a"/><path d="M165 95l-22 46 14-7 11 10 13-9 9 6z" fill="#fff"/><path d="M0 245q110-30 210 0t190-5v80H0z" fill="#fff"/><path d="M110 185h180l-12 100q-78 24-156 0z" fill="#10242b"/><ellipse cx="200" cy="185" rx="90" ry="20" fill="#9fd6df" stroke="#10242b" stroke-width="10"/><path d="M160 182l20-9 17 8-18 8zM212 188l16-10 18 9-17 7z" fill="#fff"/><path d="M118 218q82 20 164 0M122 250q78 20 156 0" stroke="#4d7480" stroke-width="3" fill="none"/></svg></section></div>
-<section id="pakker"><h2>Vælg din pakke</h2><div class="grid"><article class="card"><h3>Isbadekar Basis</h3><p>Kar (350 L) og pumpe</p><p class="price">599 kr.</p><a class="btn" data-pack="0" href="#">Betaling åbner snart</a></article><article class="card top"><b>Anbefalet</b><h3>Isbadekar + Termolåg</h3><p>Kar, pumpe og isolerende termolåg</p><p class="price">749 kr.</p><a class="btn" data-pack="1" href="#">Betaling åbner snart</a></article><article class="card"><h3>Komplet Vinterbader-pakke</h3><p>Kar, pumpe, låg, hue, sokker og termometer. Spar 307 kr.</p><p class="price">999 kr.</p><a class="btn" data-pack="2" href="#">Betaling åbner snart</a></article></div>
+<section id="pakker"><h2>Vælg din pakke</h2><div class="grid"><article class="card"><h3>Isbadekar Basis</h3><p>Kar (350 L) og pumpe</p><p class="price">599 kr.</p><a class="btn" data-pack="0" href="#">Læg i kurv</a></article><article class="card top"><b>Anbefalet</b><h3>Isbadekar + Termolåg</h3><p>Kar, pumpe og isolerende termolåg</p><p class="price">749 kr.</p><a class="btn" data-pack="1" href="#">Læg i kurv</a></article><article class="card"><h3>Komplet Vinterbader-pakke</h3><p>Kar, pumpe, låg, hue, sokker og termometer. Spar 307 kr.</p><p class="price">999 kr.</p><a class="btn" data-pack="2" href="#">Læg i kurv</a></article></div>
 <h2>Sammenlign pakkerne</h2><table><tr><th></th><th>Basis</th><th>Med låg</th><th>Komplet</th></tr><tr><th>Kar og pumpe</th><td>✓</td><td>✓</td><td>✓</td></tr><tr><th>Termolåg</th><td>–</td><td>✓</td><td>✓</td></tr><tr><th>Hue og sokker</th><td>–</td><td>–</td><td>✓</td></tr><tr><th>Termometer</th><td>–</td><td>–</td><td>✓</td></tr></table></section>
 <section id="tilbehor"><h2>Tilbehør til vinterbadning</h2><p>Neoprenhue 179 kr., neoprensokker 249 kr. og flydende termometer 129 kr.</p><p>Huen holder på varmen i hovedet, sokkerne beskytter fødderne, og termometeret viser vandets temperatur.</p>
-<h2>Isbadekarret</h2><p>Volumen: 350 liter. Mål: 80 x 75 cm. Isolering: 5 lag.</p>
+<div class="grid"><a class="btn" data-pack="3" href="#">Læg neoprenhue i kurv</a><a class="btn" data-pack="4" href="#">Læg neoprensokker i kurv</a><a class="btn" data-pack="5" href="#">Læg termometer i kurv</a></div><h2>Isbadekarret</h2><p>Volumen: 350 liter. Mål: 80 x 75 cm. Isolering: 5 lag.</p>
 <h2>Sådan kommer du i gang</h2><ol><li>Stil karret på et plant og stabilt underlag.</li><li>Saml det og fyld det med koldt vand.</li><li>Mål temperaturen, og stig roligt ned i vandet.</li></ol>
 <p>350 liter vand vejer omkring 350 kg, og dertil kommer din egen vægt. Spørg en fagperson, før du stiller karret på en altan eller hævet terrasse.</p></section>
 <section id="levering"><h2>Levering og returnering</h2><p>Fri fragt ved køb fra 699 kr. Du har 14 dages fortrydelsesret og 30 dages tilfredshedsgaranti.</p></section>
 <section id="faq"><h2>Ofte stillede spørgsmål</h2><details><summary>Hvor koldt skal vandet være?</summary><p>Begyndere kan starte ved 10–15 °C i 30–60 sekunder. Øg gradvist, og lyt til kroppen.</p></details><details><summary>Hvor længe skal jeg sidde i isbadet?</summary><p>Kort tid er nok i starten. Stå op med det samme, hvis du bliver svimmel eller utilpas.</p></details><details><summary>Skal jeg bruge is?</summary><p>Det afhænger af årstiden. Om vinteren bliver vandet udendørs ofte koldt af sig selv, om sommeren skal der is i.</p></details><details><summary>Hvor ofte skal vandet skiftes?</summary><p>Skift vandet, når det bliver uklart eller lugter, og hold karret dækket med låg.</p></details><details><summary>Kan karret stå ude om vinteren?</summary><p>Tøm karret ved hård frost, så vandet ikke fryser og beskadiger materialet.</p></details><details><summary>Hvordan kan jeg betale?</summary><p>Betalingen åbner snart. Vi planlægger MobilePay og betalingskort.</p></details><details><summary>Kan jeg fortryde mit køb?</summary><p>Ja, du har 14 dages fortrydelsesret fra den dag, du modtager varen.</p></details><details><summary>Er isbad sikkert for alle?</summary><p>Nej. Tal med din læge først, hvis du er gravid eller har hjerteproblemer, forhøjet blodtryk eller anden sygdom. Bad aldrig alene.</p></details></section>
 </main>
 <footer>NordKuld</footer>
+<dialog id="cart"><h2>Din kurv</h2><ul id="items"></ul><p id="total"></p><p id="ship"></p><button class="btn" id="pay">Betaling åbner snart</button><button class="x" id="close">Luk</button></dialog>
 <script>
-// Sæt dine Stripe-betalingslinks ind mellem anførselstegnene (Basis, Med låg, Komplet)
-const LINKS=["","",""];
-document.querySelectorAll("[data-pack]").forEach(a=>{const u=LINKS[a.dataset.pack];if(u){a.href=u;a.textContent="Køb nu"}else a.onclick=e=>e.preventDefault()});
+// Sæt Stripe-betalingslinks ind: Basis, Med låg, Komplet, Hue, Sokker, Termometer
+const LINKS=["","","","","",""];
+const P=[["Isbadekar Basis",599],["Isbadekar + Termolåg",749],["Komplet Vinterbader-pakke",999],["Neoprenhue",179],["Neoprensokker",249],["Flydende termometer",129]];
+const q=[0,0,0,0,0,0],$=i=>document.getElementById(i);
+function draw(){
+let t=0,n=0,h="";
+q.forEach((c,i)=>{if(!c)return;t+=c*P[i][1];n+=c;h+=`<li><span>${c} × ${P[i][0]}</span><button data-del="${i}" aria-label="Fjern en ${P[i][0]}">−</button></li>`});
+$("items").innerHTML=h||"<li>Kurven er tom</li>";
+$("count").textContent=n;$("total").textContent="Varer i alt: "+t+" kr.";
+$("ship").textContent=t>=699?"Du har fri fragt":"Køb for "+(699-t)+" kr. mere og få fri fragt";
+const k=q.findIndex(c=>c),ok=n===1&&LINKS[k];
+$("pay").textContent=ok?"Gå til betaling":"Betaling åbner snart";
+$("pay").onclick=ok?()=>location.href=LINKS[k]:null;
+}
+document.addEventListener("click",e=>{
+const b=e.target.closest("[data-pack],[data-del],#open,#close");if(!b)return;
+e.preventDefault();
+if(b.id==="close")return $("cart").close();
+if(b.dataset.pack)q[b.dataset.pack]++;
+if(b.dataset.del)q[b.dataset.del]--;
+draw();if(!$("cart").open)$("cart").showModal();
+});
+draw();
 </script></body></html>
