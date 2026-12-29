@@ -8,46 +8,35 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Hvor koldt skal vandet være?", "acceptedAnswer": {"@type": "Answer", "text": "Begyndere kan starte ved 10–15 °C i 30–60 sekunder. Øg gradvist, og lyt til kroppen."}}, {"@type": "Question", "name": "Hvor længe skal jeg sidde i isbadet?", "acceptedAnswer": {"@type": "Answer", "text": "Kort tid er nok i starten. Stå op med det samme, hvis du bliver svimmel eller utilpas."}}, {"@type": "Question", "name": "Skal jeg bruge is?", "acceptedAnswer": {"@type": "Answer", "text": "Det afhænger af årstiden. Om vinteren bliver vandet udendørs ofte koldt af sig selv, om sommeren skal der is i."}}, {"@type": "Question", "name": "Hvor ofte skal vandet skiftes?", "acceptedAnswer": {"@type": "Answer", "text": "Skift vandet, når det bliver uklart eller lugter, og hold karret dækket med låg."}}, {"@type": "Question", "name": "Kan karret stå ude om vinteren?", "acceptedAnswer": {"@type": "Answer", "text": "Tøm karret ved hård frost, så vandet ikke fryser og beskadiger materialet."}}, {"@type": "Question", "name": "Hvordan kan jeg betale?", "acceptedAnswer": {"@type": "Answer", "text": "Betalingen åbner snart. Vi planlægger MobilePay og betalingskort."}}, {"@type": "Question", "name": "Kan jeg fortryde mit køb?", "acceptedAnswer": {"@type": "Answer", "text": "Ja, du har 14 dages fortrydelsesret fra den dag, du modtager varen."}}, {"@type": "Question", "name": "Er isbad sikkert for alle?", "acceptedAnswer": {"@type": "Answer", "text": "Nej. Tal med din læge først, hvis du er gravid eller har hjerteproblemer, forhøjet blodtryk eller anden sygdom. Bad aldrig alene."}}]}</script>
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;800&display=swap" rel="stylesheet">
 <style>
-:root{--ink:#10242b;--ice:#eaf4f6;--water:#1d6f80;--wood:#c98b4b}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font:17px/1.6 system-ui,sans-serif;color:var(--ink);background:#fff}
-header{position:sticky;top:0;z-index:9;background:var(--ink);color:#fff}
-.bar{max-width:1000px;margin:auto;padding:10px 20px}
-.logo{font-weight:800;font-size:22px}
-nav{display:flex;gap:22px;overflow-x:auto}nav a{color:#fff;text-decoration:none;padding:6px 0;white-space:nowrap}
-section{max-width:1000px;margin:auto;padding:44px 20px;scroll-margin-top:90px}
-h1{font-size:clamp(34px,8vw,64px);line-height:1.05;margin:0 0 14px}h2{font-size:28px;line-height:1.2}
-.hero{background:var(--ice)}
-.tub{height:170px;max-width:360px;margin:30px auto 0;border-radius:12px 12px 48px 48px;background:linear-gradient(#bfe3ea 0 22%,var(--ink) 22%);border:6px solid var(--ink)}
-.btn{display:block;text-align:center;background:var(--water);color:#fff;padding:13px 20px;border-radius:8px;text-decoration:none;font-weight:600}
-.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
-.card{border:1px solid #cddfe3;border-radius:14px;padding:20px;display:flex;flex-direction:column}.card .btn{margin-top:auto}
-.top{border:3px solid var(--wood)}.price{font-size:30px;font-weight:800;margin:8px 0 14px}
-table{width:100%;border-collapse:collapse;font-size:15px}td,th{border-bottom:1px solid #cddfe3;padding:10px 4px;text-align:center}tr>:first-child{text-align:left}
-details{border-bottom:1px solid #cddfe3;padding:12px 0}summary{cursor:pointer;font-weight:600}
-footer{background:var(--ink);color:#fff;text-align:center;padding:30px 20px}
-
-body{background:#f7fafa}
-.ship{background:var(--wood);color:var(--ink);text-align:center;padding:7px;font-size:14px;font-weight:600}
-header{background:rgba(16,36,43,.97)}.logo{font-family:Outfit,system-ui,sans-serif;letter-spacing:.02em}
-h1,h2,h3,.price{font-family:Outfit,system-ui,sans-serif}
-.hero{background:linear-gradient(#10242b,#1d5563);color:#fff}
-.hero section{display:grid;gap:24px;align-items:center;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));padding-bottom:0}
-.scene{width:100%;display:block;align-self:end}
-.hero .btn{background:var(--wood);color:var(--ink);display:inline-block;padding:15px 30px}
-.btn{border-radius:40px}
-.card{background:#fff;border:0;box-shadow:0 8px 24px #10242b14}.card h3{font-size:22px;margin:6px 0}.top{border:3px solid var(--wood)}
-table{background:#fff}ol li{margin-bottom:8px}
-.top-row{display:flex;justify-content:space-between;align-items:center}
-#open{background:var(--wood);border:0;border-radius:30px;padding:8px 14px;font:600 15px system-ui;color:var(--ink)}
-dialog{width:min(92vw,400px);border:0;border-radius:16px;padding:22px;color:var(--ink)}dialog::backdrop{background:#10242bb3}
+:root{--ink:#17313a;--sand:#f3efe8;--water:#1d6f80;--wood:#c98b4b}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font:17px/1.65 system-ui,sans-serif;color:var(--ink);background:#fff}
+h1,h2,h3,.logo,.price{font-family:Outfit,system-ui,sans-serif;line-height:1.15}
+.ship{background:var(--ink);color:#fff;text-align:center;font-size:13px;padding:7px}
+header{position:sticky;top:0;z-index:9;background:#fff;border-bottom:1px solid #e5e0d8}
+.bar{max-width:1080px;margin:auto;padding:10px 20px}.top-row{display:flex;justify-content:space-between;align-items:center}.logo{font-size:25px;font-weight:800}
+nav{display:flex;justify-content:space-between;max-width:440px;padding-top:8px}nav a{color:var(--ink);text-decoration:none;font-weight:600;font-size:15px}
+#open{background:var(--ink);color:#fff;border:0;border-radius:30px;padding:9px 15px;font-size:15px}
+section{max-width:1080px;margin:auto;padding:48px 20px;scroll-margin-top:100px}h2{font-size:30px;margin:0 0 20px}
+.hero{background:var(--sand)}.hero section{display:grid;gap:20px;align-items:center;grid-template-columns:repeat(auto-fit,minmax(290px,1fr))}
+h1{font-size:clamp(36px,7vw,62px);margin:0 0 16px}.stage{background:#dbe9ea;border-radius:200px 200px 20px 20px;padding:40px 20px 16px}.scene,.art{width:100%;display:block}
+.art{background:var(--sand);border-radius:12px;margin-bottom:14px;padding:10px;max-height:220px}
+.btn{display:block;text-align:center;background:var(--ink);color:#fff;text-decoration:none;font-weight:600;padding:14px 22px;border:0;border-radius:8px}
+.hero .btn{display:inline-block}
+.grid{display:grid;gap:22px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));margin-bottom:44px}
+.card{display:flex;flex-direction:column;border:1px solid #e5e0d8;border-radius:16px;padding:16px}.card h3{font-size:21px;margin:8px 0 0}.card p{margin:6px 0}.card .btn{margin-top:auto}
+.top{border:2px solid var(--wood)}.card b{color:#8a551f;font-size:14px}.price{font-size:28px;font-weight:800}
+table{width:100%;border-collapse:collapse;font-size:15px}td,th{padding:12px 4px;border-bottom:1px solid #e5e0d8;text-align:center}tr>:first-child{text-align:left}
+#levering{background:var(--sand);border-radius:16px}details{border-bottom:1px solid #e5e0d8;padding:15px 0}summary{cursor:pointer;font-weight:600}
+footer{background:var(--ink);color:#fff;text-align:center;padding:36px 20px}
+dialog{width:min(92vw,400px);border:0;border-radius:16px;padding:22px;color:var(--ink)}dialog::backdrop{background:#17313ab3}
 #items{list-style:none;padding:0}#items li{display:flex;justify-content:space-between;gap:10px;padding:8px 0}
-#pay{width:100%;border:0;font-size:16px}.x{width:100%;margin-top:10px;background:none;border:0;padding:8px;font-size:16px}
+#pay{width:100%;font-size:16px}.x{width:100%;margin-top:10px;background:none;border:0;padding:8px;font-size:16px}
 </style></head><body>
 <header><div class="bar"><div class="top-row"><div class="logo">NordKuld</div><button id="open">🛒 Kurv (<span id="count">0</span>)</button></div><nav aria-label="Menu"><a href="#pakker">Pakker</a><a href="#tilbehor">Tilbehør</a><a href="#levering">Levering</a><a href="#faq">FAQ</a></nav></div></header>
 <div class="ship">Fri fragt fra 699 kr. og 14 dages fortrydelsesret</div>
 <main>
-<div class="hero"><section><div><h1>Isbadekar til haven – vinterbad derhjemme</h1><p>350 liter til haven eller terrassen. Fra 599 kr.</p><a class="btn" href="#pakker">Se pakkerne</a></div><svg class="scene" viewBox="0 0 400 320" role="img" aria-label="Illustration af et isbadekar i en vinterhave"><circle cx="315" cy="70" r="34" fill="#f2c27a"/><path d="M0 250L70 120l45 80 50-105 75 155z" fill="#2f5d6a"/><path d="M165 95l-22 46 14-7 11 10 13-9 9 6z" fill="#fff"/><path d="M0 245q110-30 210 0t190-5v80H0z" fill="#fff"/><path d="M110 185h180l-12 100q-78 24-156 0z" fill="#10242b"/><ellipse cx="200" cy="185" rx="90" ry="20" fill="#9fd6df" stroke="#10242b" stroke-width="10"/><path d="M160 182l20-9 17 8-18 8zM212 188l16-10 18 9-17 7z" fill="#fff"/><path d="M118 218q82 20 164 0M122 250q78 20 156 0" stroke="#4d7480" stroke-width="3" fill="none"/></svg></section></div>
-<section id="pakker"><h2>Vælg din pakke</h2><div class="grid"><article class="card"><h3>Isbadekar Basis</h3><p>Kar (350 L) og pumpe</p><p class="price">599 kr.</p><a class="btn" data-pack="0" href="#">Læg i kurv</a></article><article class="card top"><b>Anbefalet</b><h3>Isbadekar + Termolåg</h3><p>Kar, pumpe og isolerende termolåg</p><p class="price">749 kr.</p><a class="btn" data-pack="1" href="#">Læg i kurv</a></article><article class="card"><h3>Komplet Vinterbader-pakke</h3><p>Kar, pumpe, låg, hue, sokker og termometer. Spar 307 kr.</p><p class="price">999 kr.</p><a class="btn" data-pack="2" href="#">Læg i kurv</a></article></div>
+<div class="hero"><section><div><h1>Isbadekar til haven – vinterbad derhjemme</h1><p>350 liter til haven eller terrassen. Fra 599 kr.</p><a class="btn" href="#pakker">Se pakkerne</a></div><div class="stage"><svg class="scene" viewBox="0 0 240 200" aria-hidden="true"><ellipse cx="115" cy="180" rx="90" ry="10" fill="#0001"/><path d="M50 70h130l-8 100q-57 20-114 0z" fill="#17313a"/><path d="M55 105q60 14 120 0M58 140q57 14 114 0" stroke="#3f626d" stroke-width="3" fill="none"/><ellipse cx="115" cy="70" rx="65" ry="15" fill="#9fd3dc" stroke="#17313a" stroke-width="7"/><path d="M88 69l15-8 14 7-13 7zM125 73l14-9 14 8-13 6z" fill="#fff"/><g transform="rotate(-12 180 40)"><ellipse cx="170" cy="38" rx="55" ry="13" fill="#c98b4b"/><rect x="155" y="20" width="30" height="8" rx="4" fill="#17313a"/></g><path d="M185 160q0-32 22-32t22 32z" fill="#1d6f80"/><rect x="183" y="158" width="48" height="12" rx="5" fill="#c98b4b"/><rect x="18" y="105" width="13" height="70" rx="6" fill="#fff" stroke="#17313a" stroke-width="3"/><circle cx="24" cy="165" r="6" fill="#d9534f"/></svg></div></section></div>
+<section id="pakker"><h2>Vælg din pakke</h2><div class="grid"><article class="card"><svg class="art" viewBox="0 0 240 200" aria-hidden="true"><ellipse cx="115" cy="180" rx="90" ry="10" fill="#0001"/><path d="M50 70h130l-8 100q-57 20-114 0z" fill="#17313a"/><path d="M55 105q60 14 120 0M58 140q57 14 114 0" stroke="#3f626d" stroke-width="3" fill="none"/><ellipse cx="115" cy="70" rx="65" ry="15" fill="#9fd3dc" stroke="#17313a" stroke-width="7"/><path d="M88 69l15-8 14 7-13 7zM125 73l14-9 14 8-13 6z" fill="#fff"/></svg><h3>Isbadekar Basis</h3><p>Kar (350 L) og pumpe</p><p class="price">599 kr.</p><a class="btn" data-pack="0" href="#">Læg i kurv</a></article><article class="card top"><svg class="art" viewBox="0 0 240 200" aria-hidden="true"><ellipse cx="115" cy="180" rx="90" ry="10" fill="#0001"/><path d="M50 70h130l-8 100q-57 20-114 0z" fill="#17313a"/><path d="M55 105q60 14 120 0M58 140q57 14 114 0" stroke="#3f626d" stroke-width="3" fill="none"/><ellipse cx="115" cy="70" rx="65" ry="15" fill="#9fd3dc" stroke="#17313a" stroke-width="7"/><path d="M88 69l15-8 14 7-13 7zM125 73l14-9 14 8-13 6z" fill="#fff"/><g transform="rotate(-12 180 40)"><ellipse cx="170" cy="38" rx="55" ry="13" fill="#c98b4b"/><rect x="155" y="20" width="30" height="8" rx="4" fill="#17313a"/></g></svg><b>Anbefalet</b><h3>Isbadekar + Termolåg</h3><p>Kar, pumpe og isolerende termolåg</p><p class="price">749 kr.</p><a class="btn" data-pack="1" href="#">Læg i kurv</a></article><article class="card"><svg class="art" viewBox="0 0 240 200" aria-hidden="true"><ellipse cx="115" cy="180" rx="90" ry="10" fill="#0001"/><path d="M50 70h130l-8 100q-57 20-114 0z" fill="#17313a"/><path d="M55 105q60 14 120 0M58 140q57 14 114 0" stroke="#3f626d" stroke-width="3" fill="none"/><ellipse cx="115" cy="70" rx="65" ry="15" fill="#9fd3dc" stroke="#17313a" stroke-width="7"/><path d="M88 69l15-8 14 7-13 7zM125 73l14-9 14 8-13 6z" fill="#fff"/><g transform="rotate(-12 180 40)"><ellipse cx="170" cy="38" rx="55" ry="13" fill="#c98b4b"/><rect x="155" y="20" width="30" height="8" rx="4" fill="#17313a"/></g><path d="M185 160q0-32 22-32t22 32z" fill="#1d6f80"/><rect x="183" y="158" width="48" height="12" rx="5" fill="#c98b4b"/><rect x="18" y="105" width="13" height="70" rx="6" fill="#fff" stroke="#17313a" stroke-width="3"/><circle cx="24" cy="165" r="6" fill="#d9534f"/></svg><h3>Komplet Vinterbader-pakke</h3><p>Kar, pumpe, låg, hue, sokker og termometer. Spar 307 kr.</p><p class="price">999 kr.</p><a class="btn" data-pack="2" href="#">Læg i kurv</a></article></div>
 <h2>Sammenlign pakkerne</h2><table><tr><th></th><th>Basis</th><th>Med låg</th><th>Komplet</th></tr><tr><th>Kar og pumpe</th><td>✓</td><td>✓</td><td>✓</td></tr><tr><th>Termolåg</th><td>–</td><td>✓</td><td>✓</td></tr><tr><th>Hue og sokker</th><td>–</td><td>–</td><td>✓</td></tr><tr><th>Termometer</th><td>–</td><td>–</td><td>✓</td></tr></table></section>
 <section id="tilbehor"><h2>Tilbehør til vinterbadning</h2><p>Neoprenhue 179 kr., neoprensokker 249 kr. og flydende termometer 129 kr.</p><p>Huen holder på varmen i hovedet, sokkerne beskytter fødderne, og termometeret viser vandets temperatur.</p>
 <div class="grid"><a class="btn" data-pack="3" href="#">Læg neoprenhue i kurv</a><a class="btn" data-pack="4" href="#">Læg neoprensokker i kurv</a><a class="btn" data-pack="5" href="#">Læg termometer i kurv</a></div><h2>Isbadekarret</h2><p>Volumen: 350 liter. Mål: 80 x 75 cm. Isolering: 5 lag.</p>
